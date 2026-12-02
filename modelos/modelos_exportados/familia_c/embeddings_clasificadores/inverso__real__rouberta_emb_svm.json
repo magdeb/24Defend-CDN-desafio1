@@ -1,0 +1,24 @@
+{
+  "familia": "C",
+  "base": "20_80",
+  "dataset": "inverso",
+  "semilla_global": 123,
+  "escenario": "real",
+  "modelo": "rouberta_emb_svm",
+  "encoder": "rouberta",
+  "transformer": "pln-udelar/rouberta-base-uy22-cased",
+  "max_len": 128,
+  "pooling": "mean_attention_mask",
+  "hiperparametros": {
+    "svc__C": 1
+  },
+  "pesos_clases_train": {
+    "0": 0.6471354166666666,
+    "1": 2.1991150442477876
+  },
+  "umbral": 0.3368758587009664,
+  "clases": [
+    0,
+    1
+  ]
+}

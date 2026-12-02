@@ -1,0 +1,24 @@
+{
+  "familia": "C",
+  "base": "20_80",
+  "dataset": "inverso",
+  "semilla_global": 123,
+  "escenario": "aumentado_sin_email",
+  "modelo": "beto_emb_lr",
+  "encoder": "beto",
+  "transformer": "dccuchile/bert-base-spanish-wwm-cased",
+  "max_len": 128,
+  "pooling": "mean_attention_mask",
+  "hiperparametros": {
+    "logisticregression__C": 1
+  },
+  "pesos_clases_train": {
+    "0": 0.6504329004329005,
+    "1": 2.161870503597122
+  },
+  "umbral": 0.43986883759498596,
+  "clases": [
+    0,
+    1
+  ]
+}
