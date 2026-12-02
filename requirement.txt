@@ -1,0 +1,30 @@
+# Dependencias del notebook 24Defend y de sus scripts.
+# Python: 3.12.10
+# Modelado
+accelerate==1.16.0
+gensim==4.4.0
+ipython==9.17.1
+joblib==1.6.0
+matplotlib==3.10.0
+numpy==2.3.5
+openpyxl==3.1.5
+pandas==2.3.3
+scikit-learn==1.9.1
+scipy==1.16.3
+sentence-transformers==6.3.0
+torch==2.15.0
+tqdm==4.70.1
+transformers==5.24.1
+safetensors
+
+# EDA
+fg-data-profiling==4.20.0
+ipykernel==7.3.0
+ipython==9.17.1
+matplotlib==3.10.0
+numpy==2.3.5
+openpyxl==3.1.5
+pandas==2.3.3
+scikit-learn==1.9.1
+scipy==1.16.3
+seaborn==0.13.2
