@@ -1,0 +1,17 @@
+familia,base,variante,semilla_global,dataset,escenario,modelo,archivo,umbral,tipo_puntuacion,n_train,cv_f1_media,tamano_mb
+A,20_80,20_80_real,123,20_80_real,Con email,Regresión logística,familia_a\20_80_real__regresion_logistica.joblib,0.5,probabilidad_estimada,497,0.752537921887767,0.122
+A,20_80,20_80_real,123,20_80_real,Con email,Naive Bayes,familia_a\20_80_real__naive_bayes.joblib,0.46780586346348113,probabilidad_estimada,497,0.7713437079303193,0.076
+A,20_80,20_80_real,123,20_80_real,Con email,SVM,familia_a\20_80_real__svm.joblib,0.11326709788646903,margen_decision,497,0.7705024214509593,0.095
+A,20_80,20_80_real,123,20_80_real,Con email,Random Forest,familia_a\20_80_real__random_forest.joblib,0.4452000000000002,probabilidad_estimada,497,0.7582434986573245,4.175
+A,20_80,20_80_real_sin_email,123,20_80_real,Sin email,Regresión logística,familia_a\20_80_real_sin_email__regresion_logistica.joblib,0.4915401842581866,probabilidad_estimada,447,0.7228874340433847,0.063
+A,20_80,20_80_real_sin_email,123,20_80_real,Sin email,Naive Bayes,familia_a\20_80_real_sin_email__naive_bayes.joblib,0.6446646502749226,probabilidad_estimada,447,0.7544321516878677,0.063
+A,20_80,20_80_real_sin_email,123,20_80_real,Sin email,SVM,familia_a\20_80_real_sin_email__svm.joblib,-0.08636953001389293,margen_decision,447,0.7559923526765632,0.079
+A,20_80,20_80_real_sin_email,123,20_80_real,Sin email,Random Forest,familia_a\20_80_real_sin_email__random_forest.joblib,0.41333333333333333,probabilidad_estimada,447,0.7431930033790499,1.878
+A,20_80,20_80_aumentada,123,20_80_aumentado,Con email,Regresión logística,familia_a\20_80_aumentada__regresion_logistica.joblib,0.541700598918622,probabilidad_estimada,4497,0.7477298522948806,0.445
+A,20_80,20_80_aumentada,123,20_80_aumentado,Con email,Naive Bayes,familia_a\20_80_aumentada__naive_bayes.joblib,0.6311176524372835,probabilidad_estimada,4497,0.7347064008028273,0.217
+A,20_80,20_80_aumentada,123,20_80_aumentado,Con email,SVM,familia_a\20_80_aumentada__svm.joblib,0.0,margen_decision,4497,0.8018024204024004,0.445
+A,20_80,20_80_aumentada,123,20_80_aumentado,Con email,Random Forest,familia_a\20_80_aumentada__random_forest.joblib,0.3937333333333333,probabilidad_estimada,4497,0.7062575155215592,23.348
+A,20_80,20_80_aumentada_sin_email,123,20_80_aumentado,Sin email,Regresión logística,familia_a\20_80_aumentada_sin_email__regresion_logistica.joblib,0.4982316034322632,probabilidad_estimada,4207,0.7135427807486632,0.102
+A,20_80,20_80_aumentada_sin_email,123,20_80_aumentado,Sin email,Naive Bayes,familia_a\20_80_aumentada_sin_email__naive_bayes.joblib,0.6202919850039156,probabilidad_estimada,4207,0.6984824946527074,0.186
+A,20_80,20_80_aumentada_sin_email,123,20_80_aumentado,Sin email,SVM,familia_a\20_80_aumentada_sin_email__svm.joblib,-0.12815758336127925,margen_decision,4207,0.7893019089971777,0.354
+A,20_80,20_80_aumentada_sin_email,123,20_80_aumentado,Sin email,Random Forest,familia_a\20_80_aumentada_sin_email__random_forest.joblib,0.43333333333333335,probabilidad_estimada,4207,0.6665225002291432,11.002
