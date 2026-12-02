@@ -1,0 +1,13 @@
+familia,base,modelo,escenario,archivo,tamano_mb
+B,20_80,cnn,cnn_20_80_real,familia_b\cnn_20_80_real.pt,2.008
+B,20_80,lstm,lstm_20_80_real,familia_b\lstm_20_80_real.pt,0.544
+B,20_80,gru,gru_20_80_real,familia_b\gru_20_80_real.pt,1.835
+B,20_80,cnn,cnn_20_80_sin_email,familia_b\cnn_20_80_sin_email.pt,1.675
+B,20_80,lstm,lstm_20_80_sin_email,familia_b\lstm_20_80_sin_email.pt,0.454
+B,20_80,gru,gru_20_80_sin_email,familia_b\gru_20_80_sin_email.pt,1.598
+B,20_80,cnn,cnn_20_80_aumentado,familia_b\cnn_20_80_aumentado.pt,3.768
+B,20_80,lstm,lstm_20_80_aumentado,familia_b\lstm_20_80_aumentado.pt,3.636
+B,20_80,gru,gru_20_80_aumentado,familia_b\gru_20_80_aumentado.pt,2.281
+B,20_80,cnn,cnn_20_80_sin_email_aumentado,familia_b\cnn_20_80_sin_email_aumentado.pt,2.59
+B,20_80,lstm,lstm_20_80_sin_email_aumentado,familia_b\lstm_20_80_sin_email_aumentado.pt,2.356
+B,20_80,gru,gru_20_80_sin_email_aumentado,familia_b\gru_20_80_sin_email_aumentado.pt,1.114
