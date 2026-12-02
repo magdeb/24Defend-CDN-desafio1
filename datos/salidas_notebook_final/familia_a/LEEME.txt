@@ -1,0 +1,6 @@
+Conservar detector_familia_a.py y modelo_familia_a.joblib en la misma carpeta.
+Instalar requirements_inferencia.txt en un entorno compatible.
+Ejecutar desde esa carpeta: import joblib; detector = joblib.load("modelo_familia_a.joblib")
+Usar detector.clasificar("texto del mensaje").
+Si tipo_puntuacion es margen_decision, no interpretarlo como porcentaje.
+Cargar exclusivamente archivos joblib de procedencia confiable.

@@ -1,0 +1,10 @@
+numpy==2.3.5
+pandas==2.3.3
+scikit-learn==1.9.1
+scipy==1.16.3
+joblib==1.6.0
+sentence-transformers==6.3.0
+torch==2.15.0
+openpyxl==3.1.5
+matplotlib==3.10.0
+ipython==9.17.1

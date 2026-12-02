@@ -1,0 +1,116 @@
+{
+  "semilla_global": 123,
+  "dataset": "20_80_aumentado",
+  "escenario": "Con email",
+  "modelo": "SVM",
+  "distribuciones_elegibles": [
+    "20_80"
+  ],
+  "criterio_seleccion": "SVM 20/80 aumentado por F1, AP y capacidad de inferencia local; sin test",
+  "validacion_cruzada_folds": 5,
+  "validacion_cruzada_esquema": "StratifiedGroupKFold por es_phishing y campañas SBERT/plantilla",
+  "modelo_sbert_campanas": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "umbral_sbert_campanas": 0.95,
+  "regla_campanas": "coseno SBERT >= 0.95 O misma plantilla",
+  "umbral_nominal": 0.0,
+  "tipo_puntuacion": "margen_decision",
+  "regla_decision": "score phishing >= umbral OOF de configuracion final fija",
+  "N_train": 4497,
+  "phishing_train_pct": 22.97,
+  "tfidf": {
+    "analyzer": "word",
+    "binary": false,
+    "decode_error": "strict",
+    "dtype": "<class 'numpy.float64'>",
+    "encoding": "utf-8",
+    "input": "content",
+    "lowercase": true,
+    "max_df": 1.0,
+    "max_features": null,
+    "min_df": 2,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "norm": "l2",
+    "preprocessor": null,
+    "smooth_idf": true,
+    "stop_words": [
+      "el",
+      "la",
+      "los",
+      "las",
+      "un",
+      "una",
+      "unos",
+      "unas",
+      "de",
+      "del",
+      "al",
+      "en",
+      "con"
+    ],
+    "strip_accents": "unicode",
+    "sublinear_tf": true,
+    "token_pattern": "(?u)\\b\\w\\w+\\b",
+    "tokenizer": null,
+    "use_idf": true,
+    "vocabulary": null
+  },
+  "clasificador_parametros": {
+    "C": 1.0,
+    "class_weight": {
+      "0": 0.6491050808314087,
+      "1": 2.176669893514037
+    },
+    "dual": "auto",
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "loss": "squared_hinge",
+    "max_iter": 5000,
+    "multi_class": "ovr",
+    "penalty": "l2",
+    "random_state": 123,
+    "tol": 0.0001,
+    "verbose": 0
+  },
+  "balanced_accuracy_cv_grupo": 0.8779811967200294,
+  "f1_cv_grupo": 0.8082639588639389,
+  "ba_cv_grupo_media": 0.8779811967200294,
+  "ba_cv_grupo_desvio": 0.042149595601376016,
+  "evaluacion_test": [
+    {
+      "Evaluación": "Por mensaje",
+      "Accuracy": 0.8629032258064516,
+      "Precision": 0.7037037037037037,
+      "Recall": 0.6785714285714286,
+      "F1": 0.6909090909090909,
+      "Balanced Accuracy": 0.7976190476190477,
+      "Especificidad": 0.9166666666666666,
+      "ROC AUC": 0.8945312500000001,
+      "FP": 8.0,
+      "FN": 9.0
+    },
+    {
+      "Evaluación": "Por grupo",
+      "Accuracy": 0.8627450980392156,
+      "Precision": 0.7037037037037037,
+      "Recall": 0.6951219512195121,
+      "F1": 0.6993865030674846,
+      "Balanced Accuracy": 0.8039246119733925,
+      "Especificidad": 0.9127272727272727,
+      "ROC AUC": 0.9083148558758315,
+      "FP": 8.0,
+      "FN": 8.333333333333334
+    }
+  ],
+  "alcance_evaluado": "Con email; test CSV histórico de la base 20_80",
+  "python": "3.12.10",
+  "versiones_inferencia": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.16.3",
+    "joblib": "1.6.0"
+  }
+}
