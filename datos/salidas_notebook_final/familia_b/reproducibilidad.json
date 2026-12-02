@@ -1,0 +1,184 @@
+{
+  "semilla": 123,
+  "n_folds": 5,
+  "forzar_cpu": false,
+  "configuraciones_hiperparametros": [
+    {
+      "nombre": "referencia",
+      "max_vocab": 12000,
+      "emb_dim": 100,
+      "max_len_cap": 160,
+      "min_freq": 1,
+      "batch_size": 32,
+      "max_epocas": 12,
+      "paciencia": 3,
+      "lr": 0.001,
+      "dropout": 0.3,
+      "hidden": 64,
+      "weight_decay": 0.0001,
+      "ft_window": 5,
+      "ft_epochs": 10
+    },
+    {
+      "nombre": "busqueda_01",
+      "weight_decay": 0.001,
+      "paciencia": 4,
+      "min_freq": 2,
+      "max_vocab": 8000,
+      "max_len_cap": 128,
+      "max_epocas": 24,
+      "lr": 0.0003,
+      "hidden": 48,
+      "ft_window": 3,
+      "ft_epochs": 12,
+      "emb_dim": 64,
+      "dropout": 0.2,
+      "batch_size": 16
+    },
+    {
+      "nombre": "busqueda_02",
+      "weight_decay": 1e-05,
+      "paciencia": 2,
+      "min_freq": 2,
+      "max_vocab": 4000,
+      "max_len_cap": 160,
+      "max_epocas": 24,
+      "lr": 0.0005,
+      "hidden": 96,
+      "ft_window": 3,
+      "ft_epochs": 8,
+      "emb_dim": 128,
+      "dropout": 0.4,
+      "batch_size": 16
+    },
+    {
+      "nombre": "busqueda_03",
+      "weight_decay": 1e-05,
+      "paciencia": 2,
+      "min_freq": 1,
+      "max_vocab": 6000,
+      "max_len_cap": 96,
+      "max_epocas": 18,
+      "lr": 0.0003,
+      "hidden": 48,
+      "ft_window": 5,
+      "ft_epochs": 12,
+      "emb_dim": 64,
+      "dropout": 0.2,
+      "batch_size": 16
+    },
+    {
+      "nombre": "busqueda_04",
+      "weight_decay": 1e-05,
+      "paciencia": 4,
+      "min_freq": 1,
+      "max_vocab": 4000,
+      "max_len_cap": 128,
+      "max_epocas": 24,
+      "lr": 0.0003,
+      "hidden": 96,
+      "ft_window": 3,
+      "ft_epochs": 12,
+      "emb_dim": 100,
+      "dropout": 0.2,
+      "batch_size": 32
+    }
+  ],
+  "modelo_sbert_campanas": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "criterio_sinteticos": "texto_plantilla_sbert095",
+  "pesos_clases": "n/(2*n_clase) calculados sobre train del fold o train final",
+  "umbral_sbert_campanas": 0.95,
+  "regla_campanas": "SBERT >= 0.95 O plantilla igual",
+  "dispositivo": "cpu",
+  "max_epocas_cv": 24,
+  "cantidad_candidatos": 5,
+  "espacio_busqueda": {
+    "max_vocab": [
+      4000,
+      6000,
+      8000,
+      12000
+    ],
+    "emb_dim": [
+      64,
+      100,
+      128
+    ],
+    "max_len_cap": [
+      96,
+      128,
+      160
+    ],
+    "min_freq": [
+      1,
+      2
+    ],
+    "batch_size": [
+      16,
+      32
+    ],
+    "max_epocas": [
+      12,
+      18,
+      24
+    ],
+    "paciencia": [
+      2,
+      3,
+      4
+    ],
+    "lr": [
+      0.0003,
+      0.0005,
+      0.001
+    ],
+    "dropout": [
+      0.2,
+      0.3,
+      0.4
+    ],
+    "hidden": [
+      48,
+      64,
+      96
+    ],
+    "weight_decay": [
+      1e-05,
+      0.0001,
+      0.001
+    ],
+    "ft_window": [
+      3,
+      5
+    ],
+    "ft_epochs": [
+      8,
+      12
+    ]
+  },
+  "paciencias_cv": [
+    2,
+    3,
+    4
+  ],
+  "umbral_cv_reporte": 0.5,
+  "seleccion_umbral_final": "F1 de phishing con OOF real",
+  "seleccion_epocas_final": "mediana de mejores epocas internas del candidato elegido",
+  "seleccion_hiperparametros": "F1 de phishing medio en validaciones internas",
+  "versiones": {
+    "python": "3.12.10",
+    "plataforma": "Windows-11-10.0.26200-SP0",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "sklearn": "1.9.1",
+    "gensim": "4.4.0"
+  },
+  "sha256_datos": {
+    "real_80_20": "6d5335fb0c634bdc26ba5c81ab6f8b59697f25058367b14195bdb03edd1cb072",
+    "real_50_50": "7a796ec7dafc74c6d8d885177b94001e8c0998dec69ac25f2074237a668d8937",
+    "real_20_80": "2896cf0f3d14d75f56c427245a19f7ac582f62b75cc7be881eef65fe475f5ab0",
+    "aumentada_80_20": "901734e54b75280fe6989126e212c3bd60f31e7ec34bc65d6ebcaa3c8d291fa0",
+    "aumentada_20_80": "be03984c942155d3a73a502cda02399a118728fe66409506c2de3d5b55f6ad07"
+  }
+}
