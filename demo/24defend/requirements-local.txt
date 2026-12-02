@@ -1,0 +1,4 @@
+# Para correr la app en tu compu con uvicorn y, si querés, convertir .pt a .npz
+-r requirements.txt
+uvicorn>=0.27,<1
+torch>=2.2,<3

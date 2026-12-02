@@ -1,0 +1,3 @@
+Modelos que carga la demo: .json (Familia A, TF-IDF lineal), .npz o .pt (Familia B) y .joblib (SVM).
+Modelo recomendado: svm_20_80_aumentada_final.json (SVM definitivo del notebook, entrenado con todos los datos 20/80 aumentados). La página lo ilumina y lo elige por defecto.
+Al agregar o cambiar archivos, tocar el botón de actualizar en la página.
