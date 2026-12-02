@@ -1,0 +1,7 @@
+dataset,test,modelos_evaluados,tamano_test,pct_phishing_test
+balanceado,test_sin_email,4,170,0.476
+balanceado,test_todo,4,180,0.467
+inverso,test_sin_email,8,111,0.207
+inverso,test_todo,8,124,0.226
+original,test_sin_email,8,93,0.839
+original,test_todo,8,101,0.832
